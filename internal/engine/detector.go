@@ -313,7 +313,7 @@ func (d *DriftDetector) assessRisk(drift *models.DriftItem, resourceType string)
 		parts := strings.Split(attrName, ".")
 		last := parts[len(parts)-1]
 		if rebuildTriggeringAttrs[last] {
-			return models.RiskLow
+			return models.RiskHigh
 		}
 		return models.RiskLow
 	case models.DriftTypeMismatch:
